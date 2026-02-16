@@ -1,1 +1,1 @@
-magichouse issues
+magichouse monorepo issues
